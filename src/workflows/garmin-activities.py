@@ -52,6 +52,8 @@ def format_activity_type(activity_type: str, activity_name: str = "") -> tuple[s
         "Indoor Cycling": "Cycling",
         "Indoor Rowing": "Rowing",
         "Speed Walking": "Walking",
+        "Lap Swimming": "Swimming",
+"Open Water Swimming": "Swimming",
         "Strength Training": "Strength",
         "Treadmill Running": "Running"
     }
